@@ -18,14 +18,14 @@ An interactive **Gradio interface** is provided, allowing users to input any com
 
 ---
 
-## 🎯 Purpose
+##  Purpose
 - Demonstrates **multi-label text classification** with deep learning.
 - Provides a practical tool for **content moderation** in forums, social media, and chat platforms.
 - Showcases deployment of a DL model on **Hugging Face Spaces**.
 
 ---
 
-## ✨ Highlights
+##  Highlights
 - End-to-end **Deep Learning pipeline**: preprocessing → training → deployment.
 - Real-time inference with **Gradio**.
 - Multi-label classification across six toxicity categories.
